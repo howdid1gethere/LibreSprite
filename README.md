@@ -28,9 +28,8 @@ A fork of [LibreSprite](https://github.com/LibreSprite/LibreSprite) packaged as 
 - Android APK built from the v1.2 source + the `ls-android-deps` wrapper, with CMake/NDK fixes (MSVC guards, bundled `tinyxml2` for the codegen host, `dlfcn.h` fallback, `GEN_ONLY` codegen pass).
 
 ### Known limitations
-- The pre-built APK is a **debug build** (not release-signed).
 - In DeX it opens as a **large window, not fully maximized** (the trade-off for fixing the crash).
-- The **Line tool** still drops some frames on long strokes — the input lag is fixed; the remaining cost is preview rendering.
+- The **Line tool** drops a couple of negligible frames on very long strokes — the input lag is fixed, and the optimized release build smoothed out the rest.
 
 ---
 
